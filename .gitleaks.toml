@@ -1,0 +1,10 @@
+# Default Gitleaks rules. Add paths here only for binary assets or fixtures with fake data,
+# and say why in the description.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Images and other binary assets"
+paths = [
+  '''.*\.(jpg|jpeg|png|webp|pdf|wasm)$''',
+]
